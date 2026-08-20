@@ -1,0 +1,1 @@
+Copy the original project's image files into this folder. The HTML already references the original Image/ filenames.

@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="ARTERIORS-inspired responsive e-commerce website project.">
+    <title>ARTERIORS | E-Commerce Website</title>
+    <link rel="preconnect" href="https://cdnjs.cloudflare.com">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+</head>
+<body>
+
+    <!-- Top Bar -->
+    <div class="top-bar">
+        <div class="top-left">
+            <span>Can we help you?</span>
+            <a href="tel:18003382150">1-800-338-2150</a>
+        </div>
+        <div class="top-center">
+            <a href="#collection">Free Shipping on Lighting*</a>
+        </div>
+        <div class="top-right">
+            <a href="#showroom">Find a Showroom</a>
+            <a href="#contact">Apply to the Trade Program</a>
+        </div>
+    </div>
+
+    <!-- Navbar -->
+    <header class="navbar">
+        <button class="menu-button" id="menu-button" type="button" aria-label="Open menu" aria-controls="side-menu" aria-expanded="false">
+            <span class="menu-lines" aria-hidden="true">☰</span> Menu
+        </button>
+
+        <a class="logo" href="#" aria-label="Arteriors home">ARTERIORS</a>
+
+        <nav class="nav-icons" aria-label="Quick actions">
+            <button type="button" class="icon-button" aria-label="Search"><i class="fa-solid fa-magnifying-glass"></i></button>
+            <button type="button" class="icon-button" aria-label="Wishlist"><i class="fa-regular fa-heart"></i></button>
+            <button type="button" class="icon-button" aria-label="Account"><i class="fa-regular fa-user"></i></button>
+            <button type="button" class="icon-button" aria-label="Shopping cart"><i class="fa-solid fa-cart-shopping"></i></button>
+        </nav>
+    </header>
+
+    <!-- Side Menu -->
+    <div class="menu-overlay" id="menu-overlay" aria-hidden="true"></div>
+    <aside class="menu" id="side-menu" aria-hidden="true">
+        <div class="nav-icon">
+            <h2>Arteriors Home</h2>
+            <button class="close-button" id="close-button" type="button" aria-label="Close menu">✕</button>
+        </div>
+        <ul>
+            <li><a href="#collection">New</a></li>
+            <li><a href="#category">Lighting</a></li>
+            <li><a href="#category">Furniture</a></li>
+            <li><a href="#category">Wall</a></li>
+            <li><a href="#category">Outdoor</a></li>
+            <li><a href="#category">Accessories</a></li>
+            <li><a href="#category">Shop By Room</a></li>
+            <li><a href="#featured">Guest Designers</a></li>
+            <li><a href="#inspiration">Gallery</a></li>
+            <li><a href="#collection">Outlet</a></li>
+            <li><a href="#collection">My Portfolio</a></li>
+            <li><a href="#showroom">Find a Showroom</a></li>
+            <li><a href="#footer">About Us</a></li>
+            <li><a href="#footer">Blog</a></li>
+            <li><a href="#contact">Contact Us</a></li>
+            <li><a href="#contact">Contract</a></li>
+        </ul>
+    </aside>
+
+    <main>
+        <!-- Hero -->
+        <section class="hero-section">
+            <div class="hero-image">
+                <img src="Image/Home Image.webp" alt="Arteriors interior collection" fetchpriority="high">
+            </div>
+            <div class="hero-content">
+                <h1>The Icons Expand</h1>
+                <p>Introducing Special Order &amp; COM Upholstery</p>
+                <a class="primary-button" href="#collection">SHOP NOW</a>
+            </div>
+        </section>
+
+        <!-- Category -->
+        <section class="category-section section-padding" id="category">
+            <h2 class="section-title">Shop by Category</h2>
+            <div class="category-container">
+                <a class="category-card" href="#collection"><div class="img-card"><img src="Image/Category Image-1webp.webp" alt="Lighting" loading="lazy"></div><h3>Lighting</h3></a>
+                <a class="category-card" href="#collection"><div class="img-card"><img src="Image/Category Image-2.webp" alt="Furniture" loading="lazy"></div><h3>Furniture</h3></a>
+                <a class="category-card" href="#collection"><div class="img-card"><img src="Image/Category Image-3.webp" alt="Wall" loading="lazy"></div><h3>Wall</h3></a>
+                <a class="category-card" href="#collection"><div class="img-card"><img src="Image/Category Image-4.webp" alt="Outdoor" loading="lazy"></div><h3>Outdoor</h3></a>
+                <a class="category-card" href="#collection"><div class="img-card"><img src="Image/Category Image-5.webp" alt="Accessories" loading="lazy"></div><h3>Accessories</h3></a>
+            </div>
+        </section>
+
+        <!-- Banners -->
+        <section class="split-banner section-padding">
+            <article class="image-banner">
+                <img src="Image/Banner Image 1.jpg" alt="Las Vegas Market" loading="lazy">
+                <div class="banner-content"><p>Join us at</p><h2>Las Vegas Market</h2><a class="glass-button" href="#contact">RSVP TODAY</a></div>
+            </article>
+            <article class="image-banner">
+                <img src="Image/Banner Image 2.jpg" alt="Barry Dixon collection" loading="lazy">
+                <div class="banner-content"><p>New From</p><h2>Barry Dixon</h2><a class="glass-button" href="#featured">EXPLORE GUEST DESIGNERS</a></div>
+            </article>
+        </section>
+
+        <!-- Collection -->
+        <section class="collection-section section-padding" id="collection">
+            <h2 class="section-title">Explore the Collection</h2>
+            <div class="collection-container">
+                <article class="collection-card"><div class="image-box"><img src="Image/Explere The Image-1.webp" alt="Delfino Swivel Chair" loading="lazy"><button class="heart-button" aria-label="Save Delfino Swivel Chair"><i class="fa-regular fa-heart"></i></button><span class="product-badge">New</span></div><h3>Delfino Swivel Chair</h3></article>
+                <article class="collection-card"><div class="image-box"><img src="Image/Explere The Image-2.webp" alt="Alexandra Swivel Chair" loading="lazy"><button class="heart-button" aria-label="Save Alexandra Swivel Chair"><i class="fa-regular fa-heart"></i></button><span class="product-badge">New</span></div><h3>Alexandra Swivel Chair</h3></article>
+                <article class="collection-card"><div class="image-box"><img src="Image/Explere The Image-3.webp" alt="Selene Chaise" loading="lazy"><button class="heart-button" aria-label="Save Selene Chaise"><i class="fa-regular fa-heart"></i></button><span class="product-badge">New</span></div><h3>Selene Chaise</h3></article>
+                <article class="collection-card"><div class="image-box"><img src="Image/Explere The Image-4.webp" alt="Lana Swivel Chair" loading="lazy"><button class="heart-button" aria-label="Save Lana Swivel Chair"><i class="fa-regular fa-heart"></i></button><span class="product-badge">New</span></div><h3>Lana Swivel Chair</h3></article>
+                <article class="collection-card"><div class="image-box"><img src="Image/Explere The Image-5.webp" alt="Turner Sofa" loading="lazy"><button class="heart-button" aria-label="Save Turner Sofa"><i class="fa-regular fa-heart"></i></button><span class="product-badge">New</span></div><h3>Turner Sofa</h3></article>
+                <article class="collection-card"><div class="image-box"><img src="Image/Explere The Image-6.webp" alt="Duprey Settee" loading="lazy"><button class="heart-button" aria-label="Save Duprey Settee"><i class="fa-regular fa-heart"></i></button><span class="product-badge">New</span></div><h3>Duprey Settee</h3></article>
+                <article class="collection-card"><div class="image-box"><img src="Image/Explere The Image-7.webp" alt="Avalon Swivel Ottoman" loading="lazy"><button class="heart-button" aria-label="Save Avalon Swivel Ottoman"><i class="fa-regular fa-heart"></i></button><span class="product-badge">New</span></div><h3>Avalon Swivel Ottoman</h3></article>
+                <article class="collection-card"><div class="image-box"><img src="Image/Explere The Image-8.webp" alt="Poppy Swivel Chair" loading="lazy"><button class="heart-button" aria-label="Save Poppy Swivel Chair"><i class="fa-regular fa-heart"></i></button><span class="product-badge">New</span></div><h3>Poppy Swivel Chair</h3></article>
+            </div>
+        </section>
+
+        <!-- Featured -->
+        <section class="split-banner section-padding" id="featured">
+            <article class="image-banner">
+                <img src="Image/Side Image-1.webp" alt="Arteriors Trade Program" loading="lazy">
+                <div class="banner-content"><h2>Arteriors Trade Program</h2><a class="glass-button" href="#contact">APPLY NOW</a></div>
+            </article>
+            <article class="image-banner">
+                <img src="Image/Side Image-2.webp" alt="Elevating Commercial Spaces" loading="lazy">
+                <div class="banner-content"><h2>Elevating Commercial Spaces</h2><a class="glass-button" href="#contact">LEARN MORE</a></div>
+            </article>
+        </section>
+
+        <!-- Heritage -->
+        <section class="heritage-section section-padding">
+            <div class="heritage-heading"><h2>A Heritage of <br>Distinction</h2></div>
+            <div class="heritage-content">
+                <p>What began 35 years ago as a boutique accessories company has matured into a global force within the design industry.</p>
+                <p>With an ever-expanding selection of premium lighting, furniture, wall décor and accessories, Arteriors redefines the spaces where we live, play and work. You will find creativity, elements of surprise, and meticulous craftsmanship throughout our collection.</p>
+                <img src="Image/Video Image.webp" alt="Arteriors design collection" loading="lazy">
+            </div>
+        </section>
+
+        <!-- Inspiration -->
+        <section class="inspiration section-padding" id="inspiration">
+            <div class="inspiration-container">
+                <article class="image-banner"><img src="Image/Side Image New-1.webp" alt="Ready-to-Ship" loading="lazy"><div class="banner-content"><h2>Ready-to-Ship</h2><a class="glass-button" href="#collection">SHOP AVAILABLE DESIGNS</a></div></article>
+                <article class="image-banner"><img src="Image/Side Image New-2.webp" alt="Luxury For Less" loading="lazy"><div class="banner-content"><h2>Luxury For Less</h2><a class="glass-button" href="#collection">SHOP OUTLET</a></div></article>
+                <article class="image-banner"><img src="Image/Side Image New-3.webp" alt="Be Inspired" loading="lazy"><div class="banner-content"><h2>Be Inspired</h2><a class="glass-button" href="#collection">EXPLORE OUR CATALOGS</a></div></article>
+            </div>
+        </section>
+
+        <!-- Showroom -->
+        <section class="showroom-section section-padding" id="showroom">
+            <h2 class="section-title">Visit Our Showroom</h2>
+            <div class="showroom-container">
+                <a class="showroom-card" href="#contact"><div class="img-card"><img src="Image/Showroom Image-1.webp" alt="Dallas showroom" loading="lazy"></div><h3>Dallas</h3></a>
+                <a class="showroom-card" href="#contact"><div class="img-card"><img src="Image/Showroom Image-2.webp" alt="London showroom" loading="lazy"></div><h3>London</h3></a>
+                <a class="showroom-card" href="#contact"><div class="img-card"><img src="Image/Showroom Image-3.webp" alt="Los Angeles showroom" loading="lazy"></div><h3>Los Angeles</h3></a>
+                <a class="showroom-card" href="#contact"><div class="img-card"><img src="Image/Showroom Image-4.webp" alt="New York showroom" loading="lazy"></div><h3>New York</h3></a>
+                <a class="showroom-card" href="#contact"><div class="img-card"><img src="Image/Showroom Image-5.webp" alt="Arteriors Outlets" loading="lazy"></div><h3>Arteriors Outlets</h3></a>
+            </div>
+        </section>
+
+        <!-- Contact / Newsletter -->
+        <section class="contact-section section-padding" id="contact">
+            <div class="contact-copy">
+                <h2>Design, Delivered</h2>
+                <p>Curated collections and exclusive updates, straight to your inbox.</p>
+            </div>
+            <div class="contact-grid">
+                <form class="contact-form" id="newsletter-form" novalidate>
+                    <label for="email">E-mail Address</label>
+                    <input id="email" name="email" type="email" placeholder="Enter your e-mail address" autocomplete="email" required>
+                    <label for="market">Market Sector</label>
+                    <select id="market" name="market" required>
+                        <option value="" disabled selected>Choose Market Sector</option>
+                        <option>Residential</option><option>Retail</option><option>Hospitality</option><option>Contract</option><option>Consumer</option><option>Other</option>
+                    </select>
+                    <button type="submit">SUBSCRIBE</button>
+                    <p class="form-message" id="form-message" role="status" aria-live="polite"></p>
+                </form>
+                <div class="contact-image"><img src="Image/Footer Image.webp" alt="Arteriors interior" loading="lazy"></div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer-section" id="footer">
+        <div class="footer-heading"><h2>ARTERIORS</h2></div>
+        <div class="footer-container">
+            <div class="footer-column footer-contact">
+                <h3>CONTACT US</h3>
+                <a href="tel:18003382150"><i class="fa-solid fa-phone"></i> 1-800-338-2150</a>
+                <h3>FOLLOW US</h3>
+                <div class="footer-icon">
+                    <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="#" aria-label="Pinterest"><i class="fa-brands fa-pinterest-p"></i></a>
+                    <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+                    <a href="#" aria-label="TikTok"><i class="fa-brands fa-tiktok"></i></a>
+                </div>
+                <p>#ARTERIORSHOME</p>
+            </div>
+
+            <div class="footer-column"><h3>Categories</h3><ul><li>New</li><li>Lighting</li><li>Furniture</li><li>Wall</li><li>Outdoor</li><li>Accessories</li><li>Shop by Room</li><li>Guest Designers</li><li>Outlet</li></ul></div>
+            <div class="footer-column"><h3>Customer Service</h3><ul><li>Contact Us</li><li>About Us</li><li>Careers</li><li>FAQ</li><li>Track Your Order</li><li>Returns &amp; Replacements</li><li>Sustainability</li><li>Tailored Solutions</li><li>Arteriors Outlet</li></ul></div>
+            <div class="footer-column"><h3>Ways To Shop</h3><ul><li>Trade</li><li>Contract</li><li>Markets</li><li>Find a Showroom</li><li>Catalogs</li></ul></div>
+        </div>
+    </footer>
+
+    <script src="index.js" defer></script>
+</body>
+</html>
